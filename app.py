@@ -7,8 +7,8 @@ from deep_translator import GoogleTranslator
 from gtts import gTTS
 import tempfile
 
-# Tesseract path
-pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+# # Tesseract path
+# pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
 
 st.title("📸 Image Text Extractor + Translator + Speaker")
 
